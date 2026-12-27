@@ -49,4 +49,4 @@ This project is released under the [MIT License](LICENSE). Datasets used in the 
 
 ## Disclaimer
 
-This project is for academic and research use. It gives a probability, not a guarantee. If you receive a suspicious message, do not click the link or share an OTP, and report it to your bank or the national cyber crime portal (cybercrime.gov.in).
+This project is for academic and research use. It gives a probability, not a guarantee. If you receive a suspicious message, do not click the link or share an OTP, and report it to your bank or the [national cyber crime portal](cybercrime.gov.in).
