@@ -7,7 +7,7 @@
 
 Final-year project, Department of Computer Science, Atma Ram Sanatan Dharma College, University of Delhi.
 
-## About the project
+## Overview
 
 Scam messages reach people every day: a "KYC expiring" alert from a bank, a job offer that asks for a registration fee, a lottery prize nobody entered for. Many of them look genuine, and one tap on the wrong link can cost someone their savings.
 
